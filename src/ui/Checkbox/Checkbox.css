@@ -1,0 +1,33 @@
+.checkbox {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    cursor: pointer;
+  }
+  
+  .checkbox__input {
+    display: none;
+  }
+  
+  .checkbox__box {
+    width: 24px;
+    height: 24px;
+    border: 2px solid #d3d3d3;
+    border-radius: 4px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #fff;
+  }
+  
+  .checkbox__input:checked + .checkbox__box {
+    background: #006855;
+    border-color: #006855;
+  }
+  
+  .checkbox__label {
+    font-size: 16px;
+    line-height: 24px;
+    color: #050505;
+  }
+  

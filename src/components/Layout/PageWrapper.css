@@ -1,0 +1,7 @@
+.page-wrapper {
+    min-height: 100vh;
+    background: #ffffff;
+    display: flex;
+    justify-content: center;
+  }
+  

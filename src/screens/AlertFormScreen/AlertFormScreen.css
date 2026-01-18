@@ -1,0 +1,27 @@
+.alert-form-container {
+  width: 100%;
+  max-width: 600px;   
+  margin: 0 auto;     /* centre le bloc */
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+}
+
+/* Titre principal */
+.alert-form-title {
+  font-family: Roboto, system-ui, -apple-system, "Segoe UI", Arial, sans-serif;
+  font-size: 32px;
+  line-height: 40px;
+  font-weight: 900;
+  color: #050505;
+
+  margin: 0;        
+}
+.alert-form-cards {
+  width: 100%;
+  max-width: 335px;     
+  display: flex;
+  flex-direction: column;
+  gap: 16px;             
+  margin: 0 auto;       
+}

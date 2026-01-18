@@ -1,0 +1,22 @@
+.primary-button {
+  width: 100%;
+  height: 64px;
+  padding: var(--space-4) var(--space-6);
+  border-radius: var(--radius-md);
+  border: none;
+
+  background: var(--color-accent);
+  box-shadow: var(--shadow-md);
+
+  color: #ffffff;
+  font-family: var(--font-sans);
+  font-size: var(--button-size);
+  line-height: var(--button-line);
+  font-weight: var(--button-weight);
+    transition: background 0.2s ease;
+  }
+  
+  .primary-button:hover {
+    background: var(--color-accent-hover);
+  }
+  

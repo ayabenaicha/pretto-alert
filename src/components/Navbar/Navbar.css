@@ -1,0 +1,74 @@
+/* ===== Navbar wrapper ===== */
+.navbar {
+  width: 100%;
+  background: #ffffff;
+  border-bottom: 1px solid #e5e5e5; /* trait horizontal */
+}
+
+/* ===== Inner container ===== */
+.navbar__container {
+  width: 100%;
+  height: 64px;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  padding-left: 40px;   
+  padding-right: 24px;
+}
+
+/* ===== Logo ===== */
+.navbar-logo {
+  display: flex;
+  align-items: center;
+}
+
+.navbar-logo img {
+  height: 24px;
+  width: auto;
+}
+
+/* ===== Actions (burger area) ===== */
+.navbar__actions {
+  height: 100%;
+  display: flex;
+  align-items: center;
+
+  padding-left: 24px;
+  border-left: 1px solid #e5e5e5; /* trait vertical */
+}
+
+/* ===== Burger button ===== */
+.burger-button {
+  display: none;
+  flex-direction: column;
+  justify-content: space-between;
+
+  width: 24px;
+  height: 18px;
+
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 0;
+}
+
+.burger-button span {
+  height: 2px;
+  width: 100%;
+  background-color: #050505;
+  border-radius: 1px;
+}
+
+/* ===== Mobile ===== */
+@media (max-width: 768px) {
+  .navbar__container {
+    padding-left: 16px;
+    padding-right: 16px;
+  }
+
+  .burger-button {
+    display: flex;
+  }
+}

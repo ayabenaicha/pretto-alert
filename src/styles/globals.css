@@ -1,0 +1,76 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+}
+
+:root {
+  /* =========================
+     Fonts
+  ========================== */
+  --font-sans: "Roboto", system-ui, -apple-system, "Segoe UI", Arial, sans-serif;
+
+  /* =========================
+     Text styles
+  ========================== */
+  --title-size: 2rem;            /* 32px */
+  --title-line: 1.25;            /* 40/32 */
+  --title-weight: 900;
+
+  --body-size: 1rem;             /* 16px */
+  --body-line: 1.5;              /* 24/16 */
+  --body-weight: 400;
+  --body-strong-weight: 600;
+
+  --card-title-size: 1.125rem;   /* 18px */
+  --card-title-line: 1.3333;     /* 24/18 */
+  --card-title-weight: 900;
+
+  --button-size: 1.125rem;       /* 18px */
+  --button-line: 1.5556;         /* 28/18 */
+  --button-weight: 600;
+
+  --caption-size: 0.75rem;       /* 12px */
+  --caption-line: 1.3333;        /* 16/12 */
+  --caption-weight: 400;
+  --caption-letter: 0.02em;
+
+  /* =========================
+     Colors
+  ========================== */
+  --color-bg-primary: #ffffff;
+  --color-bg-secondary: #f5f5f5;
+
+  --color-text-primary: #050505;
+  --color-text-secondary: #475569;
+
+  --color-border: #d3d3d3;
+
+  --color-accent: #006855;
+  --color-accent-hover: #005a4a;
+
+  /* =========================
+     Spacing
+  ========================== */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 24px;
+  --space-8: 32px;
+  --space-10: 40px;
+
+  /* =========================
+     Radius & shadow
+  ========================== */
+  --radius-sm: 4px;
+  --radius-md: 8px;
+
+  --shadow-md: 0px 2px 8px rgba(5, 5, 5, 0.15);
+}

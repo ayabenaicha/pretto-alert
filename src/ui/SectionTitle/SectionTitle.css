@@ -1,0 +1,7 @@
+.section-title {
+  font-family: var(--font-sans);
+  font-size: var(--card-title-size);
+  line-height: var(--card-title-line);
+  font-weight: var(--card-title-weight);
+  color: var(--color-text-primary);
+}

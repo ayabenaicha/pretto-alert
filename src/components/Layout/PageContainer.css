@@ -1,0 +1,16 @@
+.page-container {
+    width: 100%;
+    max-width: 720px;
+    padding: 24px 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+    background: #ffffff;
+  }
+  
+  @media (min-width: 1024px) {
+    .page-container {
+      padding-top: 40px;
+    }
+  }
+  

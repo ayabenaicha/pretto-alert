@@ -1,0 +1,48 @@
+.radio {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    cursor: pointer;
+  }
+  
+
+  .radio__input {
+    position: absolute;
+    opacity: 0;
+    pointer-events: none;
+  }
+  
+  .radio__circle {
+    width: 24px;
+    height: 24px;
+    border: 2px solid #d3d3d3;
+    border-radius: 50%;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    background: #fff;
+  }
+  
+  .radio__dot {
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    background: #fff;
+    opacity: 0; 
+  }
+  
+  .radio__input:checked + .radio__circle {
+    border-color: #006855;
+    background: #006855; 
+  }
+  
+  .radio__input:checked + .radio__circle .radio__dot {
+    opacity: 1;
+  }
+  
+  .radio__label {
+    font-size: 16px;
+    line-height: 24px;
+    color: #050505;
+  }
+  
